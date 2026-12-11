@@ -1,3 +1,8 @@
+"""Write exactly one line (max 120 chars) to entry.txt.
+
+The output directory is MAKEFUN_OUTPUT_DIR, defaulting to /output.
+"""
+
 import os
 from pathlib import Path
 
